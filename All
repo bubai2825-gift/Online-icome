@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exclusive Reward for USA Users</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 420px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+h1 {
+    color: #222;
+    font-size: 22px;
+}
+p {
+    color: #555;
+    font-size: 15px;
+}
+.badge {
+    background: #28a745;
+    color: white;
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+.button {
+    display: block;
+    background: #ff6b00;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 18px;
+    margin-top: 20px;
+}
+.footer {
+    font-size: 12px;
+    color: #888;
+    margin-top: 20px;
+}
+.warning {
+    font-size: 13px;
+    color: #cc0000;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="badge">USA USERS ONLY 🇺🇸</div>
+
+    <h1>Complete 2 Quick Steps to Unlock Your Reward</h1>
+
+    <p>This reward is available for a limited number of users.  
+    Please follow the instructions carefully to avoid disqualification.</p>
+
+    <p><strong>Important:</strong>  
+    Use real details and do NOT skip any step.</p>
+
+    <!-- 🔴 REPLACE LINK BELOW WITH YOUR CPA GRIP SMART LINK -->
+    <a href="YOUR_CPA_GRIP_SMARTLINK_HERE" class="button">
+        Continue & Unlock Reward
+    </a>
+
+    <div class="warning">
+        ⚠️ Skipping steps may result in reward failure.
+    </div>
+
+    <div class="footer">
+        Not affiliated with Facebook. Rewards handled by third-party partners.
+    </div>
+
+</div>
+
+</body>
+</html>
+href=https://getafilenow.com/1868285
